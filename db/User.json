@@ -1,1 +1,37 @@
-[{"_id":"8ffbb404-9593-4d2b-8ffd-986f122b939e","username":"ricardo","password":"123456"}]
+[
+    {
+        "_id": "bc44e338-7350-4e6b-bf31-8392e826a609",
+        "username": "José",
+        "password": "$2b$10$RTYnyVR2drUTxsfdKpsKlOCA9SZE//kj.WRH6wgtRcSrRpx7m.jfi"
+    },
+    {
+        "_id": "5b6aa2f3-21dc-47c6-bba8-12466e82b2a7",
+        "username": "RaulC",
+        "password": "$2b$10$UuUDJAQmLUqJjpw1GKvCKODEyU4bHgMB3yYwRCIvl5tZyPdddf7Ki"
+    },
+    {
+        "_id": "aa1dfd2d-d267-47d2-8eda-788b9a47b7f9",
+        "username": "RaulH",
+        "password": "$2b$10$bKCz145fTKdUy/VTg3OwJ.fQfmG2pfQWykI9H.61qPqAPeEGesnoa"
+    },
+    {
+        "_id": "e71577a0-9916-46d4-8a0c-f56313548e1f",
+        "username": "Raul",
+        "password": "$2b$10$FKyVxtf.XTmRoyq15d5y5usAzBypDKMuBG846QCKfzkJOLc321KBK"
+    },
+    {
+        "_id": "25df3cdb-d968-4e44-989f-24a5e3848370",
+        "username": "Roberto",
+        "password": "$2b$10$oKD5FwMerw0uA3c2WRMg6uuIH55sjN6FYOkvSO3UsV5XDuvxOrHhO"
+    },
+    {
+        "_id": "d0fc8cf8-12c0-451a-a049-9883b1cfb468",
+        "username": "julian",
+        "password": "$2b$10$vGeCG1PAMTZseU8vkFYinOverkKYCZkJNJYWFcF9ehSd.vKXaKJUG"
+    },
+    {
+        "_id": "8ffbb404-9593-4d2b-8ffd-986f122b939e",
+        "username": "ricardo",
+        "password": "123456"
+    }
+]
